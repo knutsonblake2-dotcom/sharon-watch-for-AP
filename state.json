@@ -786,9 +786,9 @@
   "instructor": "Julie Morrice",
   "name": "Stained Glass Jewelry Workshop",
   "number": "50853",
-  "openings": 12,
+  "openings": 0,
   "registration_opens": "2026-12-05 10:00:00",
-  "status": "",
+  "status": "Cancelled",
   "time": "11:00 AM - 3:00 PM",
   "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/stained-glass-jewelry-workshop/45840"
  },
@@ -819,7 +819,7 @@
   "url": "https://apm.activecommunities.com/sfrecpark/Activity_Search/abstract-figurative-expressionism-for-color/45866"
  },
  "45867": {
-  "dates": "January 22, 2027 to February 19, 2027",
+  "dates": "January 15, 2027 to February 19, 2027",
   "days": "Fri",
   "enroll_label": "Enroll Now",
   "instructor": "Takeshi Nakayoshi",
